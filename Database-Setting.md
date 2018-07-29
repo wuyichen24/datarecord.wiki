@@ -4,6 +4,14 @@ Currently, there are 3 supported database systems for DataRecord:
 - PostgreSQL
 - Oracle
 
+More details for connections:
+
+| Database | Driver Class | Default Protocol | Default Port Number |
+| -- | -- | -- | -- |
+| MySQL | com.mysql.jdbc.Driver | mysql | 3306 |
+| PostgreSQL | org.postgresql.Driver | postgresql | 5432 |
+| Oracle | oracle.jdbc.driver.OracleDriver | oracle:thin:@ | 1521 |
+
 ### Table
 For any new tables, you need to add "RecordId" column as the default column, this column will be used to identify different records
 - Column name: RecordId
