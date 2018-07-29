@@ -1,0 +1,3 @@
+- [Overview](https://github.com/wuyichen24/datarecord/wiki)
+- [Getting Started](https://github.com/wuyichen24/datarecord/wiki/Getting-Started)
+- [Database Setting](https://github.com/wuyichen24/datarecord/wiki/Database-Setting)
