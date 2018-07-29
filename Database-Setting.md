@@ -25,4 +25,5 @@ CREATE TABLE `table name` (
 | INT | Integer |
 | BIGINT | Long |
 | DOUBLE | Double |
+
 Currently, Date is not supported in the current version. It will be available in the next release.
