@@ -7,9 +7,9 @@ DataRecordManager.buildConnection(DbType.MYSQL, config);
 ```
 For the first parameter of DataRecordManager.buildConnection(). you can specify the type of the database. Currently it supports MySQL, PostgreSQL and Oracle database. DbType is a enumeration type and you can use it like:
 ```java
-DataRecordManager.buildConnection(DbType.MYSQL, config);      // build connection to MySQL
-DataRecordManager.buildConnection(DbType.POSTGRESQL, config); // build connection to PostgreSQL
-DataRecordManager.buildConnection(DbType.ORACLE, config);     // build connection to Oracle
+DbType.MYSQL        // build connection to MySQL
+DbType.POSTGRESQL   // build connection to PostgreSQL
+DbType.ORACLE       // build connection to Oracle
 ```
 
 ### Close connection
