@@ -13,6 +13,10 @@ DbType.ORACLE       // build connection to Oracle
 ```
 
 ### Close connection
+Just call this line:
+```java
+DataRecordManager.closeConnection();
+```
 
 ## Create and insert new record(s) into database
 
