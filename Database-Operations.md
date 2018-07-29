@@ -1,5 +1,5 @@
-### Build and close connection
-#### Build connection
+## Build and close connection
+### Build connection
 You need to create a new GenericDbConfig object which contains all the database connection info (host, port, database name, username and password). And then pass this object into DataRecordManager.buildConnection().
 ```java
 GenericDbConfig config = new GenericDbConfig("localhost", "3306", "test", "root", "abcd1234");
@@ -12,12 +12,12 @@ DataRecordManager.buildConnection(DbType.POSTGRESQL, config); // build connectio
 DataRecordManager.buildConnection(DbType.ORACLE, config);     // build connection to Oracle
 ```
 
-#### Close connection
+### Close connection
 
-### Create and insert new record(s) into database
+## Create and insert new record(s) into database
 
-### Query records from databse
+## Query records from databse
 
-### Update existing records into database
+## Update existing records into database
 
-### Delete record(s)
+## Delete record(s)
