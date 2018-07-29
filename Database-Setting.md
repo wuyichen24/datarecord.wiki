@@ -7,21 +7,22 @@ Currently, there are 3 supported database systems for DataRecord:
 ### Table
 For any new tables, you need to add "RecordId" column as the default column, this column will be used to identify different records
 - Column name: RecordId
-- Column type: 
-------
+- Column type: bigint(20)
+- Set this column as primary key
+- You can use this template to create a new table:
+```sql
+CREATE TABLE `table name` (
+    `RecordId` bigint(20) NOT NULL AUTO_INCREMENT,
+    // add other columns
+    PRIMARY KEY (`RecordId`)
+) ENGINE=InnoDB AUTO_INCREMENT=18 DEFAULT CHARSET=latin1;
+```
 
-- For any new tables , you need to  “RecordId” column, this column will be used to identify different records
-    - Column name: “Record”
-    - Column type: bigint(20)
-    - Set this column as primary key
-    - Use this template to create
-		CREATE TABLE `table name` (
-  			`RecordId` bigint(20) NOT NULL AUTO_INCREMENT,
-  			// add other columns
-        			PRIMARY KEY (`RecordId`)
-	) ENGINE=InnoDB AUTO_INCREMENT=18 DEFAULT CHARSET=latin1;
-- The mapping between The column type in table and the field type 
-	 VARCHAR => String
-	 INT => Integer
-	 BIGINT => Long
-	 DOUBLE => Double
+### The mapping between The column type in table and the field type in Java class 
+| Column Type in DB | Field Type in Java | 
+|-|-|
+| VARCHAR | String | 
+| INT | Integer |
+| BIGINT | Long |
+| DOUBLE | Double |
+Currently, Date is not supported in the current version. It will be available in the next release.
