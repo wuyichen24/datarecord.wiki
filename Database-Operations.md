@@ -61,7 +61,7 @@ record.getDoubleVal("column_name");   // get double value
 record.getIntegerVal("column_name");  // get integer value
 record.getLongVal("column_name");     // get long value
 ```
-For getting values from records, you need to make similar function call based on the type of the column. If you try to get the value from the column is not exising in the table or the function call you make can not match the type of the column you read, it will throw an exception.
+For getting values from records, you need to make similar function call based on the type of the column. If you try to get the value from the column which is not exisitng in the table or the function call you make can not match the type of the column you read, it will throw an exception.
 
 ## Update existing record(s) into database
 After querying records from database, not only you can read values, but also you can update those existing records. You can use same function call to modified the value in any field like:
