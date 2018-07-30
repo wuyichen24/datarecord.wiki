@@ -36,6 +36,11 @@ The first parameter is the column_name, the secoond parameter is the value you w
 This function call will use function overloading to accept different types of value into different columns, so the function call will look same when you populate different types of values. Also it will check the type of the value populate into the field with the type of the column in the database when you commit your record.
 
 ### Insert records from memory into database
+After you finished creating records and you want to insert them into database. You just need to call:
+```java
+DataRecordManager.storeAndCommit();
+```
+This function will also save the change of existing records into database too.
 
 ## Query records from databse
 
