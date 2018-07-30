@@ -25,7 +25,7 @@ For create a new record, you need to call DataRecordManager.addDataRecord():
 DataRecord record = DataRecordManager.addDataRecord("table_name");
 ```
 The parameter for this function is the name of the table which this record needs to map to.
-This function will also add this new record into the commit pool. Next time when you call DataRecordManager.storeAndCommit(), this new record will be stored into database.
+This function will add this new record into the commit pool, but not insert into database directly. Next time when you call DataRecordManager.storeAndCommit(), this new record will be stored into database.
 
 ### Populate values in to a record
 After creating the new record, you can populate different values into different column, like:
