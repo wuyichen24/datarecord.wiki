@@ -43,7 +43,36 @@ DataRecordManager.storeAndCommit();
 This function will also save the change of existing records into database too.
 
 ## Query record(s) from database
+### Query records
+For querying records from database, you can make a call like:
+```java
+String whereClause = "name = 'Amy'";
+List<DataRecord> studentList = DataRecordManager.queryDataRecords("Student", whereClause);
+```
+The first parameter of the function queryDataRecords() is the table you want to query, the second parameter is the where clause.
+If there is no result for your query, the function will return a empty list rather than a null value.
+If there has some records for your query, all the records in the list will be stored into the commit pool.
+
+### Read values from records
+You can read values from the records you queried, like:
+```java
+snv.getStringVal("column_name");   // get string value
+snv.getDoubleVal("column_name");   // get double value
+snv.getIntegerVal("column_name");  // get integer value
+snv.getLongVal("column_name");     // get long value
+```
+For getting values from records, you need to make similar function call based on the type of the column. If you try to get the value from the column is not exising in the table or the function call you make can not match the type of the column you read, it will throw an exception.
 
 ## Update existing record(s) into database
+After querying records from database, not only you can read values, but also you can update those existing records. You can use same function call to modified the value in any field like:
+```java
+record.setDataField("column_name", value);
+```
+After you finish all the changes on existing records, you can call
+```java
+DataRecordManager.storeAndCommit();
+```
+save the changes into database.
 
 ## Delete record(s)
+This functionality is not available in the current version, needs to be implemented in next release.
