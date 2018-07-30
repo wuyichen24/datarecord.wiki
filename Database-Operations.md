@@ -33,7 +33,7 @@ After creating the new record, you can populate different values into different 
 record.setDataField("column_name", value);
 ```
 The first parameter is the column name, the second parameter is the value you want to populate into that column.
-This function call will use function overloading to accept different types of value into different columns, so the function call will look same when you populate different types of values. Also it will check the type of the value populate into the field with the type of the column in the database when you commit your record.
+This function call will use function overload concept to accept different types of value into different columns, so the function call will look same when you populate different types of values. Also it will check the type of the value populate into the field with the type of the column in the database when you commit your record.
 
 ### Insert record(s) from memory into database
 After you finished creating records and you want to insert them into database. You just need to call:
