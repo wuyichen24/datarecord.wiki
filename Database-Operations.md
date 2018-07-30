@@ -72,7 +72,7 @@ After you finish all the changes on existing records, you can call
 ```java
 DataRecordManager.storeAndCommit();
 ```
-save the changes into database.
+to save the changes into database.
 
 ## Delete record(s)
 This functionality is not available in the current version, needs to be implemented in next release.
