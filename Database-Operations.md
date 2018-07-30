@@ -56,10 +56,10 @@ If there has some records for your query, all the records in the list will be re
 ### Read values from records
 You can read values from the records you queried, like:
 ```java
-snv.getStringVal("column_name");   // get string value
-snv.getDoubleVal("column_name");   // get double value
-snv.getIntegerVal("column_name");  // get integer value
-snv.getLongVal("column_name");     // get long value
+record.getStringVal("column_name");   // get string value
+record.getDoubleVal("column_name");   // get double value
+record.getIntegerVal("column_name");  // get integer value
+record.getLongVal("column_name");     // get long value
 ```
 For getting values from records, you need to make similar function call based on the type of the column. If you try to get the value from the column is not exising in the table or the function call you make can not match the type of the column you read, it will throw an exception.
 
