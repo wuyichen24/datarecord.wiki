@@ -51,7 +51,7 @@ List<DataRecord> studentList = DataRecordManager.queryDataRecords("Student", whe
 ```
 The first parameter of the function queryDataRecords() is the table you want to query, the second parameter is the where clause.
 If there is no result for your query, the function will return a empty list rather than a null value.
-If there has some records for your query, all the records in the list will be stored into the commit pool.
+If there has some records for your query, all the records in the list will be returned and also stored into the commit pool.
 
 ### Read values from records
 You can read values from the records you queried, like:
