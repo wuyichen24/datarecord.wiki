@@ -2,8 +2,8 @@
 - [Getting Started](https://github.com/wuyichen24/datarecord/wiki/Getting-Started)
 - [Database Setting](https://github.com/wuyichen24/datarecord/wiki/Database-Setting)
 - [Database Operations](https://github.com/wuyichen24/datarecord/wiki/Database-Operations)
-   - [Build Connection]()
-   - [Insert]
-   - [Query]
-   - [Update]
-   - [Delete]
+   - [Build Connection](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#build-and-close-connection)
+   - [Insert](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#create-and-insert-new-records-into-database)
+   - [Query](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#query-records-from-database)
+   - [Update](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#update-existing-records-into-database)
+   - [Delete](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#delete-records)
