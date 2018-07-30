@@ -28,7 +28,7 @@ The parameter for this function is the name of the table which this record needs
 This function will add this new record into the commit pool, but not insert into database directly. Next time when you call DataRecordManager.storeAndCommit(), this new record will be stored into database.
 
 ### Populate values in to a record
-After creating the new record, you can populate different values into different column, like:
+After creating the new record, you can populate different values into different columns, like:
 ```java
 record.setDataField("column_name", value);
 ```
