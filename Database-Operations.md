@@ -19,6 +19,23 @@ DataRecordManager.closeConnection();
 ```
 
 ## Create and insert new record(s) into database
+### Create a new record
+For create a new record, you need to call DataRecordManager.addDataRecord():
+```java
+DataRecord record = DataRecordManager.addDataRecord("table_name");
+```
+The parameter for this function is the name of the table which this record needs to map to.
+This function will also add this new record into the commit pool. Next time when you call DataRecordManager.storeAndCommit(), this new record will be stored into database.
+
+### Populate values in to a record
+After creating the new record, you can populate different values into different column, like:
+```java
+record.setDataField("column_name", value);
+```
+The first parameter is the column_name, the secoond parameter is the value you want to populate into that column.
+This function call will use function overloading to accept different types of value into different columns, so the function call will look same when you populate different types of values. Also it will check the type of the value populate into the field with the type of the column in the database when you commit your record.
+
+### Insert records from memory into database
 
 ## Query records from databse
 
