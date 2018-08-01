@@ -27,3 +27,5 @@ For DataRecord object itself, it is unlike the ResultSet, which will be closed a
    - [Query](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#query-records-from-database)
    - [Update](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#update-existing-records-into-database)
    - [Delete](https://github.com/wuyichen24/datarecord/wiki/Database-Operations#delete-records)
+- Releases
+   - [v1.1](https://github.com/wuyichen24/datarecord/releases/tag/v1.1)
